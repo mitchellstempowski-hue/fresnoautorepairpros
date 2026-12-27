@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="Fresno Auto Repair Pros — auto repair in Fresno and Clovis, California">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#16233f"/><stop offset="1" stop-color="#31497a"/></linearGradient></defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <g fill="none" stroke="#ffffff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" opacity="0.92">
+    <path d="M120 452 L150 372 L1050 372 L1080 452"/><path d="M300 372 L340 300 L860 300 L900 372"/>
+    <path d="M96 452 L1104 452"/><circle cx="330" cy="470" r="34"/><circle cx="870" cy="470" r="34"/>
+    <path d="M560 210 L640 210 L640 268 L560 268 Z"/><path d="M600 196 L600 282 M546 239 L654 239"/>
+  </g>
+  <g fill="#e85d04"><circle cx="330" cy="470" r="13"/><circle cx="870" cy="470" r="13"/></g>
+  <text x="80" y="140" font-family="Arial, Helvetica, sans-serif" font-size="82" font-weight="800" fill="#ffffff">Fresno Auto Repair <tspan fill="#e85d04">Pros</tspan></text>
+  <text x="84" y="206" font-family="Arial, Helvetica, sans-serif" font-size="39" fill="#dbe3f0">Auto Repair — Fresno, Clovis &amp; the Valley, CA</text>
+  <text x="84" y="572" font-family="Arial, Helvetica, sans-serif" font-size="35" font-weight="700" fill="#ffffff">Written Estimate Before Work · BAR-Registered Shops</text>
+</svg>
