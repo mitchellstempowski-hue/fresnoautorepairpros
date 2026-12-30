@@ -23,3 +23,7 @@
 - A shop needs the customer's authorization to exceed the written estimate.
 - Customers may request the return of replaced parts.
 - The BAR also administers California's Smog Check program.
+
+## Full content
+
+- [Full site content (llms-full.txt)](https://fresnoautorepairpros.com/llms-full.txt): the complete text of every page on this site, for AI crawlers and search engines.
